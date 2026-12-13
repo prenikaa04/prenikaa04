@@ -1,6 +1,6 @@
 # Hi, I'm Prenika 👋
 
-📊 Data & BI Analyst | Economics Background | Python • SQL • Power BI • Excel | 🧠 AI & Analytics
+📊 Data & BI Analytics | Economics Background | Python • SQL • Power BI • Excel | 🧠 AI & Analytics
 
 I use data analytics, statistical thinking, and AI tools to uncover patterns in complex datasets and support practical business decisions. Backed by an economics foundation, I focus on turning raw data into clear reporting, dashboards, and operational insights while expanding into machine learning and generative AI.
 
