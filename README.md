@@ -19,17 +19,17 @@ I use data analytics, statistical thinking, and AI tools to uncover patterns in 
 ## 📂 Featured Projects
 
 ### 🤖 Customer Complaint Intelligence & Analytics
-An end to end analytics project exploring 115,000 customer complaints, company performance, and response trends using Python, PostgreSQL, Power BI, and an AI powered assistant.
+Tracked 115,000 complaints (2024–2026) where credit reporting made up 84.33% and the top three firms accounted for 80.92%, using Python, SQL, PostgreSQL, Power BI, and an AI assistant.
 
 🔗 [View Project](https://github.com/prenikaa04/Customer-Complaint-Intelligence-and-Analytics)
 
 ### 🏥 Healthcare Readmission Analysis
-Exploratory analysis of 101,763 hospital encounters to investigate patient demographics, treatment patterns, and 30 day readmission trends using Python and SQL.
+Showed 30 day readmission rates jumping from 8.4% with zero prior inpatient visits to 30.7% with 4+ prior visits across 100,000+ encounters using Python, SQL, and Power BI.
 
 🔗 [View Project](https://github.com/prenikaa04/Healthcare-Readmission-Analysis)
 
 ### 📦 Vendor Sales Analysis
-Analysis of vendor sales data to evaluate vendor performance, revenue concentration, and sales patterns that support commercial decision making.
+Evaluated $4.19B in premiums across 1,623 agencies (2005–2015), with Ohio driving 58.50% of volume and Personal Lines leading at 58.76% share and 77.96% retention across Excel, PostgreSQL, and Power BI.
 
 🔗 [View Project](https://github.com/prenikaa04/Vendor-Sales-Analysis)
 
